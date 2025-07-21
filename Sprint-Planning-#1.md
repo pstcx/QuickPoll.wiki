@@ -1,2 +1,2 @@
 - Abschluss der Planung der Software Architektur
-- Zuteilung von User Frontend und Backend User Stories
+- Zuteilung von Frontend und Backend User Stories
