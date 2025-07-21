@@ -1,6 +1,6 @@
 In meinem ersten Merge-Commit zu master habe ich das Grundgerüst für Vite (schnelleres/moderneres React-Framework) angelegt gepusht.
 
-Das Frontend kann mit dem Befehl **npm run dev** gestartet werden.
+Das Frontend kann mit dem Befehl **npm run dev** lokal gestartet werden.
 
 So sieht die Website derzeit mit dem neuen Grundgerüst aus:
 
